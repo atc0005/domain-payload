@@ -31,7 +31,7 @@ The following types of changes will be recorded in this file:
 
 - placeholder
 
-## [v0.1.0] - 2026-12-xx
+## [v0.1.0] - 2026-12-28
 
 ### Added
 
